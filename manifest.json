@@ -1,0 +1,19 @@
+{
+  "name": "會考作戰計畫",
+  "short_name": "會考計畫",
+  "description": "自訂行程、自動排週表、日期自動更新的國三會考讀書計畫",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6F7",
+  "theme_color": "#F4F6F7",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%230D7F63'/%3E%3Ctext x='256' y='330' font-size='250' font-family='sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%E8%80%83%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
